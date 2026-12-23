@@ -4,7 +4,7 @@
 
 Producer | QA | Design
 
-Carlos Noguez. Game producer, designer and maker in San Diego.
+Carlos Noguez. Game producer, designer and maker in SoCal
 
 I make games, host game jams and run CANWorkshop.
 

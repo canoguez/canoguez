@@ -37,7 +37,9 @@ I make games, host game jams and run CANWorkshop.
 | [BoDoion's 7](https://cangamedesign.itch.io/bodoions) | 2018 | Producer |
 | [Fish the Fish](https://octoprogames.itch.io/tackybox) | 2017 | Producer, audio, lead designer |
 | [The State](https://octoprogames.itch.io/the-state) | 2016 | Game designer |
+| [Picaro](https://octoprogames.itch.io/picaro-game-jam-version) | 2016 | Lead programmer, designer and producer |
 | [Hendrix: Visual Novel](https://octoprogames.itch.io/hendrix-visual-novel) | 2015 to 2017 | Lead producer, QA, build manager |
+| [In the Blue Funk](https://youtu.be/JfrhfYUuaVo) | 2015 | Made in 48 hours with Unity at the OctoPro Game Jam |
 
 ## How I work
 

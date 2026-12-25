@@ -25,8 +25,8 @@ I make games, host game jams and run CANWorkshop.
 
 | Game | Year | What I did |
 |---|---|---|
-| [Us & Beyond](https://us-and-beyond.itch.io/game) | in development | Producer |
-| [AuraNet](https://busterbluegame.itch.io/auranet) | 2023 | Producer and game design |
+| [Us And Beyond](https://us-and-beyond.itch.io/game) | 2026, in development | Producer |
+| [AuraNet](https://busterbluegame.itch.io/auranet) | 2023 to now | Producer and game design |
 | [Partita](https://partita.itch.io/partita) | 2021 to now | Producer |
 | [Dream Tower](https://octoprogames.itch.io/dream-tower) | 2020 | Producer |
 | [Project Gea](https://octoprogames.itch.io/project-gea) | 2020 | Producer |
